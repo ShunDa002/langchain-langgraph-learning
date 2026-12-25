@@ -1,0 +1,11 @@
+langgraph
+python-dotenv
+langchain-groq
+pydantic
+langgraph-checkpoint-sqlite
+langchain-community
+langchain-tavily
+faiss-cpu
+pypdf
+langchain-text-splitters
+langchain-openrouter
